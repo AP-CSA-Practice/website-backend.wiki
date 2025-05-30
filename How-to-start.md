@@ -52,6 +52,8 @@ javac -version
 
 點擊「Generate」下載專案。
 
+![螢幕擷取畫面 2025-05-30 222208](https://github.com/user-attachments/assets/12e90ce3-408c-4aca-bb1d-eb3b3ec0e970)
+
 ---
 
 ## 4. 匯入並執行專案
