@@ -60,7 +60,26 @@ javac -version
 # 解壓縮下載的檔案
 cd demo
 
+# 檢查 wrapper 資料夾內容
+ls .\.mvn\wrapper\
+
+# 應該看到兩個檔案：
+# - maven-wrapper.properties
+# - maven-wrapper.jar
+
+# 下載如果缺少的maven-wrapper.jar
+$url = "https://repo.maven.apache.org/maven2/org/apache/maven/wrapper/maven-wrapper/3.2.0/maven-wrapper-3.2.0.jar"
+Invoke-WebRequest -Uri $url -OutFile ".\.mvn\wrapper\maven-wrapper.jar"
+
+# 測試 Maven Wrapper 是否正常
+.\mvnw.cmd --version
+
+# 清理並編譯專案 
+# 如果成功，會看到 "BUILD SUCCESS"
+.\mvnw.cmd clean compile
+
 # 執行專案
 ./mvnw spring-boot:run
+# 按下CTRL+C即可停，若要重啟則再次輸入以上
 ```
 
