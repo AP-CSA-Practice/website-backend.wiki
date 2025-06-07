@@ -81,6 +81,7 @@ Invoke-WebRequest -Uri $url -OutFile ".\.mvn\wrapper\maven-wrapper.jar"
 .\mvnw.cmd clean compile
 
 # 執行專案
+# 網址是: http://localhost:8080
 ./mvnw spring-boot:run
 # 按下CTRL+C即可停，若要重啟則再次輸入以上
 ```
