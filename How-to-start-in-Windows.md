@@ -86,3 +86,26 @@ Invoke-WebRequest -Uri $url -OutFile ".\.mvn\wrapper\maven-wrapper.jar"
 # 按下CTRL+C即可停，若要重啟則再次輸入以上
 ```
 
+## 5.Installing MongoDB on Windows
+
+1. Download the MongoDB Community Server from the official website:  
+   [https://www.mongodb.com/try/download/community](https://www.mongodb.com/try/download/community)
+
+2. Run the installer and follow the setup wizard:  
+   - Choose “Complete” installation.  
+   - Select “Install MongoDB as a Service”.  
+   - (Optional but recommended) Check the box to install **MongoDB Compass**, the GUI for MongoDB.
+
+3. (Optional) Add MongoDB’s `bin` folder to your system PATH:  
+   Typically located at:  
+   `C:\Program Files\MongoDB\Server\<version>\bin`
+
+4. Open a new terminal (Command Prompt or PowerShell) and run:  
+   ```
+   mongod --version
+   ```
+   to confirm MongoDB is installed.
+
+5. Launch **MongoDB Compass** to visually explore and manage your MongoDB databases.
+
+
